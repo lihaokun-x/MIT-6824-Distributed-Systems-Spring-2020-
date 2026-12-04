@@ -27,5 +27,8 @@
 
 选择一个复习问题，先写下自己的解释，再指出字幕中支持解释的时间段。如果视频画面给出了关键图示，可以单独注明它所对应的时间。用一句待复核的问题结束笔记。
 
+- 第 01 讲配套 [MapReduce 工作节点失联练习](../examples/mapreduce-worker-failure.md)，从词频中间结果追踪失败后的重算。
+- 第 06–07 讲配套 [Raft 日志冲突与提交练习](../examples/raft-log-repair.md)，演算拒绝、回退、冲突后缀和提交时点。
+- 想围绕一个问题跨讲比较，可从 [分布式系统学习路线](study-path.md) 开始。
 - [复制 Obsidian 笔记样例](../obsidian/starter-note.md)
 - [返回仓库导览](../README.md)
